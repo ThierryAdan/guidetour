@@ -1,0 +1,484 @@
+/* Les largeurs incluent les marges intérieures (évite que la page dépasse sur mobile) */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: #000;
+  color: white;
+  font-family: Arial, sans-serif;
+  overflow: hidden;
+}
+
+/* ---------- En-tête ---------- */
+
+header {
+  text-align: center;
+  padding: 10px 16px;
+}
+
+header h1 {
+  margin: 0;
+}
+
+.slogan {
+  margin: 4px 0 10px;
+  color: #aab;
+}
+
+.barre {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+#recherche {
+  width: 280px;
+  max-width: 100%;
+  padding: 8px 14px;
+  font-size: 16px;
+  border-radius: 20px;
+  border: 1px solid #4a90d9;
+  background-color: #111;
+  color: white;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+#hasard,
+.bouton {
+  padding: 8px 14px;
+  font-size: 15px;
+  border-radius: 20px;
+  border: 1px solid #4a90d9;
+  background-color: #4a90d9;
+  color: white;
+  text-decoration: none;
+  display: inline-block;
+}
+
+#hasard:hover,
+.bouton:hover {
+  background-color: #357abd;
+}
+
+/* Favoris sous la barre de recherche */
+#favoris {
+  margin-top: 8px;
+  display: flex;
+  justify-content: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.puce {
+  padding: 4px 10px;
+  font-size: 13px;
+  border-radius: 12px;
+  border: 1px solid #f0a83c;
+  background: none;
+  color: #f0a83c;
+}
+
+.puce:hover {
+  background-color: rgba(240, 168, 60, 0.2);
+}
+
+/* ---------- Globe ---------- */
+
+/* Menu à gauche, globe à droite */
+.mise-en-page {
+  flex: 1;
+  display: flex;
+  min-height: 0;
+}
+
+main {
+  flex: 1;
+  position: relative;
+  min-width: 0;
+  min-height: 0;
+}
+
+#globe {
+  width: 100%;
+  height: 100%;
+}
+
+.legende {
+  position: absolute;
+  left: 16px;
+  bottom: 8px;
+  margin: 0;
+  font-size: 13px;
+  color: #aab;
+}
+
+.pastille {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  margin: 0 4px 0 10px;
+}
+
+.pastille-info {
+  background-color: rgba(74, 144, 217, 0.8);
+}
+
+.pastille-choisi {
+  background-color: rgba(255, 170, 60, 0.9);
+}
+
+/* ---------- Fiche pays ---------- */
+
+#fiche {
+  position: fixed;
+  top: 170px;
+  right: 20px;
+  width: 300px;
+  max-height: calc(100vh - 200px);
+  overflow-y: auto;
+  padding: 16px;
+  background-color: rgba(20, 20, 40, 0.95);
+  border: 1px solid #4a90d9;
+  border-radius: 8px;
+  display: none;
+}
+
+#fiche.visible {
+  display: block;
+}
+
+.fiche-haut {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.fiche-haut h2 {
+  margin: 0;
+  flex: 1;
+}
+
+.fiche-haut button {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 20px;
+}
+
+.fiche-haut button:hover {
+  color: #4a90d9;
+}
+
+.fiche-haut .favori.actif {
+  color: #f0a83c;
+}
+
+/* Onglets */
+.onglets {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  margin: 12px 0;
+}
+
+.onglet {
+  padding: 5px 9px;
+  font-size: 13px;
+  border-radius: 12px;
+  border: 1px solid #4a90d9;
+  background: none;
+  color: white;
+}
+
+.onglet.actif {
+  background-color: #4a90d9;
+}
+
+.liste {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.liste li {
+  padding: 8px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.liste a {
+  color: #7ab4f0;
+}
+
+.prix {
+  color: #7fd67f;
+}
+
+.etoiles {
+  color: #f0a83c;
+}
+
+.vide,
+.astuce,
+.petit {
+  color: #aab;
+  font-size: 14px;
+}
+
+/* Boutons de recherche (pays sans sélection d'hôtels ou de restos) */
+.liens-recherche {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.liens-recherche .bouton {
+  text-align: center;
+  font-size: 14px;
+}
+
+/* Formulaire d'avis */
+#form-avis {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-top: 12px;
+}
+
+#form-avis input,
+#form-avis select,
+#form-avis textarea {
+  padding: 6px;
+  font-family: inherit;
+  font-size: 14px;
+  border-radius: 6px;
+  border: 1px solid #4a90d9;
+  background-color: #111;
+  color: white;
+}
+
+#form-avis textarea {
+  min-height: 60px;
+  resize: vertical;
+}
+
+
+/* =========================================================
+   MENU LATÉRAL (adapté de la maquette Figma de Zak)
+   Mêmes couleurs que le reste du site : #4a90d9, panneau bleu nuit
+   ========================================================= */
+
+#menu-lateral {
+  width: 300px;
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 16px;
+  background-color: rgba(20, 20, 40, 0.95);
+  border-right: 1px solid #4a90d9;
+}
+
+.slogan-menu {
+  margin: 0;
+  color: #4a90d9;
+  font-style: italic;
+}
+
+/* Texte + flèche qui rebondit */
+.hint {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-size: 16px;
+  font-weight: bold;
+  transition: opacity .4s ease;
+}
+
+.hint svg {
+  width: 20px;
+  height: 32px;
+  margin-top: 4px;
+  fill: none;
+  stroke: #4a90d9;
+  stroke-width: 3;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  animation: rebond 1.2s ease-in-out infinite;
+}
+
+.hint.hidden {
+  opacity: 0;
+}
+
+@keyframes rebond {
+  0%, 100% { transform: translateY(0); }
+  50%      { transform: translateY(8px); }
+}
+
+/* Zone carrée : anneau + logo superposés */
+.zone-anneau {
+  --S: 260px; /* taille de l'anneau */
+  position: relative;
+  width: var(--S);
+  height: var(--S);
+  display: grid;
+  place-items: center;
+}
+
+/* Logo au centre */
+.logo-btn {
+  position: relative;
+  z-index: 2;
+  width: calc(var(--S) * 0.42);
+  padding: 0;
+  border: none;
+  background: none;
+  transition: transform .25s ease;
+}
+
+.logo-btn img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.logo-btn:hover {
+  transform: scale(1.05);
+}
+
+/* Anneau : caché au départ, apparaît en grandissant */
+.ring-wrap {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  opacity: 0;
+  transform: scale(.3);
+  pointer-events: none; /* pas cliquable tant qu'il est caché */
+  transition: opacity .6s ease, transform .6s cubic-bezier(.2, .9, .3, 1.2);
+}
+
+.ring-wrap.visible {
+  opacity: 1;
+  transform: scale(1);
+  pointer-events: auto;
+}
+
+.ring {
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+  animation: tourner 20s linear infinite;
+}
+
+/* Arrêt de l'anneau (et des mots) quand la souris est sur une partie */
+.ring.paused,
+.ring.paused .label {
+  animation-play-state: paused;
+}
+
+@keyframes tourner { to { transform: rotate(360deg); } }
+
+/* Les 4 parties */
+.seg {
+  cursor: pointer;
+  outline: none;
+}
+
+.seg-shape {
+  fill: #111;
+  stroke: #4a90d9;
+  stroke-width: 2;
+  transition: fill .2s ease;
+}
+
+.seg:hover .seg-shape,
+.seg:focus .seg-shape {
+  fill: #4a90d9;
+}
+
+/* Les mots restent droits : ils tournent en sens inverse de l'anneau */
+.label {
+  fill: white;
+  font-family: Arial, sans-serif;
+  font-size: 32px; /* le SVG est réduit dans le menu, donc police plus grande */
+  font-weight: bold;
+  text-anchor: middle;
+  dominant-baseline: central;
+  pointer-events: none;
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: tourner-inverse 20s linear infinite;
+}
+
+@keyframes tourner-inverse { to { transform: rotate(-360deg); } }
+
+/* ---------- Téléphone ---------- */
+
+@media (max-width: 600px) {
+  /* La page défile ; le menu passe au-dessus du globe */
+  body {
+    height: auto;
+    overflow: auto;
+  }
+
+  .mise-en-page {
+    flex-direction: column;
+  }
+
+  #menu-lateral {
+    width: 100%;
+    gap: 6px;
+    padding: 10px;
+    border-right: none;
+    border-bottom: 1px solid #4a90d9;
+  }
+
+  /* Anneau plus petit pour laisser de la place au globe */
+  .zone-anneau {
+    --S: 180px;
+  }
+
+  .hint svg {
+    height: 24px;
+  }
+
+  .slogan-menu {
+    display: none;
+  }
+
+  /* Le globe garde une vraie hauteur (flex: none sinon il s'écrase) */
+  main {
+    flex: none;
+    height: 70vh;
+  }
+
+  .slogan,
+  .legende {
+    display: none;
+  }
+
+  #fiche {
+    top: auto;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    width: auto;
+    max-height: 55vh;
+    border-radius: 8px 8px 0 0;
+  }
+}

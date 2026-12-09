@@ -1,0 +1,1820 @@
+{
+  "AF": {
+    "nom": "Afghanistan",
+    "capitale": "Kaboul",
+    "langue": "Pachto, dari",
+    "monnaie": "Afghani",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "ZA": {
+    "nom": "Afrique du Sud",
+    "capitale": "Pretoria (exécutif), Le Cap, Bloemfontein",
+    "langue": "12 langues officielles, dont l'anglais et le zoulou",
+    "monnaie": "Rand",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "AL": {
+    "nom": "Albanie",
+    "capitale": "Tirana",
+    "langue": "Albanais",
+    "monnaie": "Lek",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "DZ": {
+    "nom": "Algérie",
+    "capitale": "Alger",
+    "langue": "Arabe, tamazight",
+    "monnaie": "Dinar algérien",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "DE": {
+    "nom": "Allemagne",
+    "capitale": "Berlin",
+    "langue": "Allemand",
+    "monnaie": "Euro",
+    "hotels": [
+      {
+        "nom": "The Circus Hostel",
+        "ville": "Berlin",
+        "specialite": "Auberge sur la Rosenthaler Platz",
+        "prix": "$ · petit budget (dortoirs et chambres)"
+      }
+    ],
+    "restos": [
+      {
+        "nom": "Curry 36",
+        "ville": "Berlin",
+        "specialite": "Currywurst",
+        "prix": "$ · pas cher"
+      },
+      {
+        "nom": "Mustafa's Gemüse Kebap",
+        "ville": "Berlin",
+        "specialite": "Kebab aux légumes",
+        "prix": "$ · pas cher"
+      }
+    ],
+    "avis": []
+  },
+  "AO": {
+    "nom": "Angola",
+    "capitale": "Luanda",
+    "langue": "Portugais",
+    "monnaie": "Kwanza",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "AQ": {
+    "nom": "Antarctique",
+    "capitale": "—",
+    "langue": "—",
+    "monnaie": "—",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "SA": {
+    "nom": "Arabie saoudite",
+    "capitale": "Riyad",
+    "langue": "Arabe",
+    "monnaie": "Riyal saoudien",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "AR": {
+    "nom": "Argentine",
+    "capitale": "Buenos Aires",
+    "langue": "Espagnol",
+    "monnaie": "Peso argentin",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "AM": {
+    "nom": "Arménie",
+    "capitale": "Erevan",
+    "langue": "Arménien",
+    "monnaie": "Dram",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "AU": {
+    "nom": "Australie",
+    "capitale": "Canberra",
+    "langue": "Anglais",
+    "monnaie": "Dollar australien",
+    "lat": -25.3,
+    "lng": 133.8,
+    "hotels": [
+      {
+        "nom": "Wake Up! Sydney Central",
+        "ville": "Sydney",
+        "specialite": "Auberge en face de la gare Central",
+        "prix": "$ · petit budget (dortoirs et chambres)"
+      }
+    ],
+    "restos": [
+      {
+        "nom": "Harry's Café de Wheels",
+        "ville": "Sydney",
+        "specialite": "Tourtes australiennes (meat pies)",
+        "prix": "$ · pas cher"
+      }
+    ],
+    "avis": []
+  },
+  "AT": {
+    "nom": "Autriche",
+    "capitale": "Vienne",
+    "langue": "Allemand",
+    "monnaie": "Euro",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "AZ": {
+    "nom": "Azerbaïdjan",
+    "capitale": "Bakou",
+    "langue": "Azéri",
+    "monnaie": "Manat azerbaïdjanais",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "BS": {
+    "nom": "Bahamas",
+    "capitale": "Nassau",
+    "langue": "Anglais",
+    "monnaie": "Dollar bahaméen",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "BD": {
+    "nom": "Bangladesh",
+    "capitale": "Dacca",
+    "langue": "Bengali",
+    "monnaie": "Taka",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "BE": {
+    "nom": "Belgique",
+    "capitale": "Bruxelles",
+    "langue": "Néerlandais, français, allemand",
+    "monnaie": "Euro",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "BZ": {
+    "nom": "Belize",
+    "capitale": "Belmopan",
+    "langue": "Anglais",
+    "monnaie": "Dollar bélizien",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "BT": {
+    "nom": "Bhoutan",
+    "capitale": "Thimphou",
+    "langue": "Dzongkha",
+    "monnaie": "Ngultrum",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "MM": {
+    "nom": "Birmanie (Myanmar)",
+    "capitale": "Naypyidaw",
+    "langue": "Birman",
+    "monnaie": "Kyat",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "BY": {
+    "nom": "Biélorussie",
+    "capitale": "Minsk",
+    "langue": "Biélorusse, russe",
+    "monnaie": "Rouble biélorusse",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "BO": {
+    "nom": "Bolivie",
+    "capitale": "Sucre (La Paz : siège du gouvernement)",
+    "langue": "Espagnol, quechua, aymara",
+    "monnaie": "Boliviano",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "BA": {
+    "nom": "Bosnie-Herzégovine",
+    "capitale": "Sarajevo",
+    "langue": "Bosnien, croate, serbe",
+    "monnaie": "Mark convertible",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "BW": {
+    "nom": "Botswana",
+    "capitale": "Gaborone",
+    "langue": "Anglais, tswana",
+    "monnaie": "Pula",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "BN": {
+    "nom": "Brunei",
+    "capitale": "Bandar Seri Begawan",
+    "langue": "Malais",
+    "monnaie": "Dollar de Brunei",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "BR": {
+    "nom": "Brésil",
+    "capitale": "Brasília",
+    "langue": "Portugais",
+    "monnaie": "Réal",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "BG": {
+    "nom": "Bulgarie",
+    "capitale": "Sofia",
+    "langue": "Bulgare",
+    "monnaie": "Lev",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "BF": {
+    "nom": "Burkina Faso",
+    "capitale": "Ouagadougou",
+    "langue": "Mooré, dioula, français",
+    "monnaie": "Franc CFA",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "BI": {
+    "nom": "Burundi",
+    "capitale": "Gitega",
+    "langue": "Kirundi, français, anglais",
+    "monnaie": "Franc burundais",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "BJ": {
+    "nom": "Bénin",
+    "capitale": "Porto-Novo",
+    "langue": "Français",
+    "monnaie": "Franc CFA",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "KH": {
+    "nom": "Cambodge",
+    "capitale": "Phnom Penh",
+    "langue": "Khmer",
+    "monnaie": "Riel",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "CM": {
+    "nom": "Cameroun",
+    "capitale": "Yaoundé",
+    "langue": "Français, anglais",
+    "monnaie": "Franc CFA",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "CA": {
+    "nom": "Canada",
+    "capitale": "Ottawa",
+    "langue": "Anglais, français",
+    "monnaie": "Dollar canadien",
+    "lat": 56.1,
+    "lng": -106.3,
+    "hotels": [
+      {
+        "nom": "Auberge Saintlo Montréal",
+        "ville": "Montréal",
+        "specialite": "Auberge du centre-ville, près du Centre Bell",
+        "prix": "$ · petit budget (dortoirs et chambres)"
+      }
+    ],
+    "restos": [
+      {
+        "nom": "Schwartz's",
+        "ville": "Montréal",
+        "specialite": "Smoked meat",
+        "prix": "$ · pas cher"
+      },
+      {
+        "nom": "La Banquise",
+        "ville": "Montréal",
+        "specialite": "Poutines",
+        "prix": "$ · pas cher"
+      },
+      {
+        "nom": "St-Viateur Bagel",
+        "ville": "Montréal",
+        "specialite": "Bagels de Montréal",
+        "prix": "$ · pas cher"
+      }
+    ],
+    "avis": []
+  },
+  "CL": {
+    "nom": "Chili",
+    "capitale": "Santiago",
+    "langue": "Espagnol",
+    "monnaie": "Peso chilien",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "CN": {
+    "nom": "Chine",
+    "capitale": "Pékin",
+    "langue": "Mandarin",
+    "monnaie": "Yuan (renminbi)",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "CY": {
+    "nom": "Chypre",
+    "capitale": "Nicosie",
+    "langue": "Grec, turc",
+    "monnaie": "Euro",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "Northern Cyprus": {
+    "nom": "Chypre du Nord",
+    "capitale": "Nicosie-Nord",
+    "langue": "Turc",
+    "monnaie": "Livre turque",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "CO": {
+    "nom": "Colombie",
+    "capitale": "Bogota",
+    "langue": "Espagnol",
+    "monnaie": "Peso colombien",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "KP": {
+    "nom": "Corée du Nord",
+    "capitale": "Pyongyang",
+    "langue": "Coréen",
+    "monnaie": "Won nord-coréen",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "KR": {
+    "nom": "Corée du Sud",
+    "capitale": "Séoul",
+    "langue": "Coréen",
+    "monnaie": "Won sud-coréen",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "CR": {
+    "nom": "Costa Rica",
+    "capitale": "San José",
+    "langue": "Espagnol",
+    "monnaie": "Colón",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "HR": {
+    "nom": "Croatie",
+    "capitale": "Zagreb",
+    "langue": "Croate",
+    "monnaie": "Euro",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "CU": {
+    "nom": "Cuba",
+    "capitale": "La Havane",
+    "langue": "Espagnol",
+    "monnaie": "Peso cubain",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "CI": {
+    "nom": "Côte d'Ivoire",
+    "capitale": "Yamoussoukro",
+    "langue": "Français",
+    "monnaie": "Franc CFA",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "DK": {
+    "nom": "Danemark",
+    "capitale": "Copenhague",
+    "langue": "Danois",
+    "monnaie": "Couronne danoise",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "DJ": {
+    "nom": "Djibouti",
+    "capitale": "Djibouti",
+    "langue": "Français, arabe",
+    "monnaie": "Franc de Djibouti",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "ES": {
+    "nom": "Espagne",
+    "capitale": "Madrid",
+    "langue": "Espagnol",
+    "monnaie": "Euro",
+    "hotels": [
+      {
+        "nom": "Generator Barcelona",
+        "ville": "Barcelone",
+        "specialite": "Auberge dans le quartier de Gràcia",
+        "prix": "$ · petit budget (dortoirs et chambres)"
+      }
+    ],
+    "restos": [
+      {
+        "nom": "La Cova Fumada",
+        "ville": "Barcelone",
+        "specialite": "Tapas et « bombas » à la Barceloneta",
+        "prix": "$ · pas cher"
+      }
+    ],
+    "avis": []
+  },
+  "EE": {
+    "nom": "Estonie",
+    "capitale": "Tallinn",
+    "langue": "Estonien",
+    "monnaie": "Euro",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "SZ": {
+    "nom": "Eswatini",
+    "capitale": "Mbabane",
+    "langue": "Swati, anglais",
+    "monnaie": "Lilangeni",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "FJ": {
+    "nom": "Fidji",
+    "capitale": "Suva",
+    "langue": "Anglais, fidjien, hindi des Fidji",
+    "monnaie": "Dollar fidjien",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "FI": {
+    "nom": "Finlande",
+    "capitale": "Helsinki",
+    "langue": "Finnois, suédois",
+    "monnaie": "Euro",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "FR": {
+    "nom": "France",
+    "capitale": "Paris",
+    "langue": "Français",
+    "monnaie": "Euro",
+    "lat": 46.6,
+    "lng": 2.4,
+    "hotels": [
+      {
+        "nom": "Generator Paris",
+        "ville": "Paris",
+        "specialite": "Auberge près du canal Saint-Martin, terrasse sur le toit",
+        "prix": "$ · petit budget (dortoirs et chambres)"
+      }
+    ],
+    "restos": [
+      {
+        "nom": "Bouillon Chartier",
+        "ville": "Paris",
+        "specialite": "Cuisine française traditionnelle",
+        "prix": "$ · pas cher"
+      },
+      {
+        "nom": "L'As du Fallafel",
+        "ville": "Paris",
+        "specialite": "Falafels dans le Marais",
+        "prix": "$ · pas cher"
+      }
+    ],
+    "avis": []
+  },
+  "GA": {
+    "nom": "Gabon",
+    "capitale": "Libreville",
+    "langue": "Français",
+    "monnaie": "Franc CFA",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "GM": {
+    "nom": "Gambie",
+    "capitale": "Banjul",
+    "langue": "Anglais",
+    "monnaie": "Dalasi",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "GH": {
+    "nom": "Ghana",
+    "capitale": "Accra",
+    "langue": "Anglais",
+    "monnaie": "Cedi",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "GL": {
+    "nom": "Groenland",
+    "capitale": "Nuuk",
+    "langue": "Groenlandais, danois",
+    "monnaie": "Couronne danoise",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "GR": {
+    "nom": "Grèce",
+    "capitale": "Athènes",
+    "langue": "Grec",
+    "monnaie": "Euro",
+    "hotels": [
+      {
+        "nom": "City Circus Athens",
+        "ville": "Athènes",
+        "specialite": "Auberge à Psyrri, vue sur l'Acropole",
+        "prix": "$ · petit budget (dortoirs et chambres)"
+      }
+    ],
+    "restos": [
+      {
+        "nom": "O Kostas",
+        "ville": "Athènes",
+        "specialite": "Souvlaki",
+        "prix": "$ · pas cher"
+      }
+    ],
+    "avis": []
+  },
+  "GT": {
+    "nom": "Guatemala",
+    "capitale": "Guatemala",
+    "langue": "Espagnol",
+    "monnaie": "Quetzal",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "GN": {
+    "nom": "Guinée",
+    "capitale": "Conakry",
+    "langue": "Français",
+    "monnaie": "Franc guinéen",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "GQ": {
+    "nom": "Guinée équatoriale",
+    "capitale": "Malabo",
+    "langue": "Espagnol, français, portugais",
+    "monnaie": "Franc CFA",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "GW": {
+    "nom": "Guinée-Bissau",
+    "capitale": "Bissau",
+    "langue": "Portugais",
+    "monnaie": "Franc CFA",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "GY": {
+    "nom": "Guyana",
+    "capitale": "Georgetown",
+    "langue": "Anglais",
+    "monnaie": "Dollar du Guyana",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "GE": {
+    "nom": "Géorgie",
+    "capitale": "Tbilissi",
+    "langue": "Géorgien",
+    "monnaie": "Lari",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "HT": {
+    "nom": "Haïti",
+    "capitale": "Port-au-Prince",
+    "langue": "Créole haïtien, français",
+    "monnaie": "Gourde",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "HN": {
+    "nom": "Honduras",
+    "capitale": "Tegucigalpa",
+    "langue": "Espagnol",
+    "monnaie": "Lempira",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "HU": {
+    "nom": "Hongrie",
+    "capitale": "Budapest",
+    "langue": "Hongrois",
+    "monnaie": "Forint",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "IN": {
+    "nom": "Inde",
+    "capitale": "New Delhi",
+    "langue": "Hindi, anglais",
+    "monnaie": "Roupie indienne",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "ID": {
+    "nom": "Indonésie",
+    "capitale": "Jakarta",
+    "langue": "Indonésien",
+    "monnaie": "Roupie indonésienne",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "IQ": {
+    "nom": "Irak",
+    "capitale": "Bagdad",
+    "langue": "Arabe, kurde",
+    "monnaie": "Dinar irakien",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "IR": {
+    "nom": "Iran",
+    "capitale": "Téhéran",
+    "langue": "Persan",
+    "monnaie": "Rial iranien",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "IE": {
+    "nom": "Irlande",
+    "capitale": "Dublin",
+    "langue": "Irlandais, anglais",
+    "monnaie": "Euro",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "IS": {
+    "nom": "Islande",
+    "capitale": "Reykjavik",
+    "langue": "Islandais",
+    "monnaie": "Couronne islandaise",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "IL": {
+    "nom": "Israël",
+    "capitale": "Jérusalem (statut contesté)",
+    "langue": "Hébreu",
+    "monnaie": "Shekel",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "IT": {
+    "nom": "Italie",
+    "capitale": "Rome",
+    "langue": "Italien",
+    "monnaie": "Euro",
+    "hotels": [
+      {
+        "nom": "YellowSquare Rome",
+        "ville": "Rome",
+        "specialite": "Auberge près de la gare Termini",
+        "prix": "$ · petit budget (dortoirs et chambres)"
+      }
+    ],
+    "restos": [
+      {
+        "nom": "Pizzarium Bonci",
+        "ville": "Rome",
+        "specialite": "Pizza al taglio",
+        "prix": "$ · pas cher"
+      },
+      {
+        "nom": "Trapizzino",
+        "ville": "Rome",
+        "specialite": "Pochettes de pizza garnies",
+        "prix": "$ · pas cher"
+      }
+    ],
+    "avis": []
+  },
+  "JM": {
+    "nom": "Jamaïque",
+    "capitale": "Kingston",
+    "langue": "Anglais",
+    "monnaie": "Dollar jamaïcain",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "JP": {
+    "nom": "Japon",
+    "capitale": "Tokyo",
+    "langue": "Japonais",
+    "monnaie": "Yen",
+    "lat": 36.2,
+    "lng": 138.3,
+    "hotels": [
+      {
+        "nom": "Nui. Hostel & Bar Lounge",
+        "ville": "Tokyo",
+        "specialite": "Auberge à Kuramae, près d'Asakusa",
+        "prix": "$ · petit budget (dortoirs et chambres)"
+      }
+    ],
+    "restos": [
+      {
+        "nom": "Ichiran Shibuya",
+        "ville": "Tokyo",
+        "specialite": "Ramen tonkotsu",
+        "prix": "$ · pas cher"
+      }
+    ],
+    "avis": []
+  },
+  "JO": {
+    "nom": "Jordanie",
+    "capitale": "Amman",
+    "langue": "Arabe",
+    "monnaie": "Dinar jordanien",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "KZ": {
+    "nom": "Kazakhstan",
+    "capitale": "Astana",
+    "langue": "Kazakh, russe",
+    "monnaie": "Tenge",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "KE": {
+    "nom": "Kenya",
+    "capitale": "Nairobi",
+    "langue": "Swahili, anglais",
+    "monnaie": "Shilling kényan",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "KG": {
+    "nom": "Kirghizistan",
+    "capitale": "Bichkek",
+    "langue": "Kirghiz, russe",
+    "monnaie": "Som",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "XK": {
+    "nom": "Kosovo",
+    "capitale": "Pristina",
+    "langue": "Albanais, serbe",
+    "monnaie": "Euro",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "KW": {
+    "nom": "Koweït",
+    "capitale": "Koweït",
+    "langue": "Arabe",
+    "monnaie": "Dinar koweïtien",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "LA": {
+    "nom": "Laos",
+    "capitale": "Vientiane",
+    "langue": "Lao",
+    "monnaie": "Kip",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "LS": {
+    "nom": "Lesotho",
+    "capitale": "Maseru",
+    "langue": "Sesotho, anglais",
+    "monnaie": "Loti",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "LV": {
+    "nom": "Lettonie",
+    "capitale": "Riga",
+    "langue": "Letton",
+    "monnaie": "Euro",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "LB": {
+    "nom": "Liban",
+    "capitale": "Beyrouth",
+    "langue": "Arabe",
+    "monnaie": "Livre libanaise",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "LR": {
+    "nom": "Liberia",
+    "capitale": "Monrovia",
+    "langue": "Anglais",
+    "monnaie": "Dollar libérien",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "LY": {
+    "nom": "Libye",
+    "capitale": "Tripoli",
+    "langue": "Arabe",
+    "monnaie": "Dinar libyen",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "LT": {
+    "nom": "Lituanie",
+    "capitale": "Vilnius",
+    "langue": "Lituanien",
+    "monnaie": "Euro",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "LU": {
+    "nom": "Luxembourg",
+    "capitale": "Luxembourg",
+    "langue": "Luxembourgeois, français, allemand",
+    "monnaie": "Euro",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "MK": {
+    "nom": "Macédoine du Nord",
+    "capitale": "Skopje",
+    "langue": "Macédonien, albanais",
+    "monnaie": "Denar",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "MG": {
+    "nom": "Madagascar",
+    "capitale": "Antananarivo",
+    "langue": "Malgache, français",
+    "monnaie": "Ariary",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "MY": {
+    "nom": "Malaisie",
+    "capitale": "Kuala Lumpur",
+    "langue": "Malais",
+    "monnaie": "Ringgit",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "MW": {
+    "nom": "Malawi",
+    "capitale": "Lilongwe",
+    "langue": "Anglais, chichewa",
+    "monnaie": "Kwacha malawite",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "ML": {
+    "nom": "Mali",
+    "capitale": "Bamako",
+    "langue": "Bambara (et autres langues nationales)",
+    "monnaie": "Franc CFA",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "MA": {
+    "nom": "Maroc",
+    "capitale": "Rabat",
+    "langue": "Arabe, amazighe",
+    "monnaie": "Dirham marocain",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "MR": {
+    "nom": "Mauritanie",
+    "capitale": "Nouakchott",
+    "langue": "Arabe",
+    "monnaie": "Ouguiya",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "MX": {
+    "nom": "Mexique",
+    "capitale": "Mexico",
+    "langue": "Espagnol",
+    "monnaie": "Peso mexicain",
+    "hotels": [],
+    "restos": [
+      {
+        "nom": "El Huequito",
+        "ville": "Mexico",
+        "specialite": "Tacos al pastor",
+        "prix": "$ · pas cher"
+      }
+    ],
+    "avis": []
+  },
+  "MD": {
+    "nom": "Moldavie",
+    "capitale": "Chișinău",
+    "langue": "Roumain",
+    "monnaie": "Leu moldave",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "MN": {
+    "nom": "Mongolie",
+    "capitale": "Oulan-Bator",
+    "langue": "Mongol",
+    "monnaie": "Tugrik",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "ME": {
+    "nom": "Monténégro",
+    "capitale": "Podgorica",
+    "langue": "Monténégrin",
+    "monnaie": "Euro",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "MZ": {
+    "nom": "Mozambique",
+    "capitale": "Maputo",
+    "langue": "Portugais",
+    "monnaie": "Metical",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "NA": {
+    "nom": "Namibie",
+    "capitale": "Windhoek",
+    "langue": "Anglais",
+    "monnaie": "Dollar namibien",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "NI": {
+    "nom": "Nicaragua",
+    "capitale": "Managua",
+    "langue": "Espagnol",
+    "monnaie": "Córdoba",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "NE": {
+    "nom": "Niger",
+    "capitale": "Niamey",
+    "langue": "Haoussa et autres langues nationales",
+    "monnaie": "Franc CFA",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "NG": {
+    "nom": "Nigeria",
+    "capitale": "Abuja",
+    "langue": "Anglais",
+    "monnaie": "Naira",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "NO": {
+    "nom": "Norvège",
+    "capitale": "Oslo",
+    "langue": "Norvégien",
+    "monnaie": "Couronne norvégienne",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "NC": {
+    "nom": "Nouvelle-Calédonie",
+    "capitale": "Nouméa",
+    "langue": "Français",
+    "monnaie": "Franc Pacifique",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "NZ": {
+    "nom": "Nouvelle-Zélande",
+    "capitale": "Wellington",
+    "langue": "Anglais, maori",
+    "monnaie": "Dollar néo-zélandais",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "NP": {
+    "nom": "Népal",
+    "capitale": "Katmandou",
+    "langue": "Népalais",
+    "monnaie": "Roupie népalaise",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "OM": {
+    "nom": "Oman",
+    "capitale": "Mascate",
+    "langue": "Arabe",
+    "monnaie": "Rial omanais",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "UG": {
+    "nom": "Ouganda",
+    "capitale": "Kampala",
+    "langue": "Anglais, swahili",
+    "monnaie": "Shilling ougandais",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "UZ": {
+    "nom": "Ouzbékistan",
+    "capitale": "Tachkent",
+    "langue": "Ouzbek",
+    "monnaie": "Sum",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "PK": {
+    "nom": "Pakistan",
+    "capitale": "Islamabad",
+    "langue": "Ourdou, anglais",
+    "monnaie": "Roupie pakistanaise",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "PS": {
+    "nom": "Palestine",
+    "capitale": "Jérusalem-Est (revendiquée) ; Ramallah (siège)",
+    "langue": "Arabe",
+    "monnaie": "Shekel israélien, dinar jordanien",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "PA": {
+    "nom": "Panama",
+    "capitale": "Panama",
+    "langue": "Espagnol",
+    "monnaie": "Balboa et dollar américain",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "PG": {
+    "nom": "Papouasie-Nouvelle-Guinée",
+    "capitale": "Port Moresby",
+    "langue": "Tok pisin, anglais, hiri motu",
+    "monnaie": "Kina",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "PY": {
+    "nom": "Paraguay",
+    "capitale": "Asuncion",
+    "langue": "Espagnol, guarani",
+    "monnaie": "Guarani",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "NL": {
+    "nom": "Pays-Bas",
+    "capitale": "Amsterdam",
+    "langue": "Néerlandais",
+    "monnaie": "Euro",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "PH": {
+    "nom": "Philippines",
+    "capitale": "Manille",
+    "langue": "Filipino, anglais",
+    "monnaie": "Peso philippin",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "PL": {
+    "nom": "Pologne",
+    "capitale": "Varsovie",
+    "langue": "Polonais",
+    "monnaie": "Złoty",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "PR": {
+    "nom": "Porto Rico",
+    "capitale": "San Juan",
+    "langue": "Espagnol, anglais",
+    "monnaie": "Dollar américain",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "PT": {
+    "nom": "Portugal",
+    "capitale": "Lisbonne",
+    "langue": "Portugais",
+    "monnaie": "Euro",
+    "hotels": [
+      {
+        "nom": "Home Lisbon Hostel",
+        "ville": "Lisbonne",
+        "specialite": "Auberge familiale dans la Baixa, souper « Mamma »",
+        "prix": "$ · petit budget (dortoirs et chambres)"
+      }
+    ],
+    "restos": [
+      {
+        "nom": "Pastéis de Belém",
+        "ville": "Lisbonne",
+        "specialite": "Pastéis de nata",
+        "prix": "$ · pas cher"
+      },
+      {
+        "nom": "Time Out Market Lisboa",
+        "ville": "Lisbonne",
+        "specialite": "Aire de restauration",
+        "prix": "$ · pas cher"
+      }
+    ],
+    "avis": []
+  },
+  "PE": {
+    "nom": "Pérou",
+    "capitale": "Lima",
+    "langue": "Espagnol, quechua, aymara",
+    "monnaie": "Sol",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "QA": {
+    "nom": "Qatar",
+    "capitale": "Doha",
+    "langue": "Arabe",
+    "monnaie": "Riyal qatari",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "RO": {
+    "nom": "Roumanie",
+    "capitale": "Bucarest",
+    "langue": "Roumain",
+    "monnaie": "Leu roumain",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "GB": {
+    "nom": "Royaume-Uni",
+    "capitale": "Londres",
+    "langue": "Anglais",
+    "monnaie": "Livre sterling",
+    "hotels": [
+      {
+        "nom": "YHA London Central",
+        "ville": "Londres",
+        "specialite": "Auberge près d'Oxford Street",
+        "prix": "$ · petit budget (dortoirs et chambres)"
+      }
+    ],
+    "restos": [
+      {
+        "nom": "Borough Market",
+        "ville": "Londres",
+        "specialite": "Marché et cuisine de rue",
+        "prix": "$ · pas cher"
+      }
+    ],
+    "avis": []
+  },
+  "RU": {
+    "nom": "Russie",
+    "capitale": "Moscou",
+    "langue": "Russe",
+    "monnaie": "Rouble russe",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "RW": {
+    "nom": "Rwanda",
+    "capitale": "Kigali",
+    "langue": "Kinyarwanda, français, anglais, swahili",
+    "monnaie": "Franc rwandais",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "CF": {
+    "nom": "République centrafricaine",
+    "capitale": "Bangui",
+    "langue": "Français, sango",
+    "monnaie": "Franc CFA",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "DO": {
+    "nom": "République dominicaine",
+    "capitale": "Saint-Domingue",
+    "langue": "Espagnol",
+    "monnaie": "Peso dominicain",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "CG": {
+    "nom": "République du Congo",
+    "capitale": "Brazzaville",
+    "langue": "Français",
+    "monnaie": "Franc CFA",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "CD": {
+    "nom": "République démocratique du Congo",
+    "capitale": "Kinshasa",
+    "langue": "Français",
+    "monnaie": "Franc congolais",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "EH": {
+    "nom": "Sahara occidental",
+    "capitale": "El Ayoun (statut contesté)",
+    "langue": "Arabe",
+    "monnaie": "Dirham marocain",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "SV": {
+    "nom": "Salvador",
+    "capitale": "San Salvador",
+    "langue": "Espagnol",
+    "monnaie": "Dollar américain",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "RS": {
+    "nom": "Serbie",
+    "capitale": "Belgrade",
+    "langue": "Serbe",
+    "monnaie": "Dinar serbe",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "SL": {
+    "nom": "Sierra Leone",
+    "capitale": "Freetown",
+    "langue": "Anglais",
+    "monnaie": "Leone",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "SK": {
+    "nom": "Slovaquie",
+    "capitale": "Bratislava",
+    "langue": "Slovaque",
+    "monnaie": "Euro",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "SI": {
+    "nom": "Slovénie",
+    "capitale": "Ljubljana",
+    "langue": "Slovène",
+    "monnaie": "Euro",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "SO": {
+    "nom": "Somalie",
+    "capitale": "Mogadiscio",
+    "langue": "Somali, arabe",
+    "monnaie": "Shilling somalien",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "Somaliland": {
+    "nom": "Somaliland",
+    "capitale": "Hargeisa",
+    "langue": "Somali, arabe",
+    "monnaie": "Shilling du Somaliland",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "SD": {
+    "nom": "Soudan",
+    "capitale": "Khartoum",
+    "langue": "Arabe, anglais",
+    "monnaie": "Livre soudanaise",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "SS": {
+    "nom": "Soudan du Sud",
+    "capitale": "Djouba",
+    "langue": "Anglais",
+    "monnaie": "Livre sud-soudanaise",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "LK": {
+    "nom": "Sri Lanka",
+    "capitale": "Sri Jayawardenapura Kotte",
+    "langue": "Cingalais, tamoul",
+    "monnaie": "Roupie srilankaise",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "CH": {
+    "nom": "Suisse",
+    "capitale": "Berne",
+    "langue": "Allemand, français, italien, romanche",
+    "monnaie": "Franc suisse",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "SR": {
+    "nom": "Suriname",
+    "capitale": "Paramaribo",
+    "langue": "Néerlandais",
+    "monnaie": "Dollar du Suriname",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "SE": {
+    "nom": "Suède",
+    "capitale": "Stockholm",
+    "langue": "Suédois",
+    "monnaie": "Couronne suédoise",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "SY": {
+    "nom": "Syrie",
+    "capitale": "Damas",
+    "langue": "Arabe",
+    "monnaie": "Livre syrienne",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "SN": {
+    "nom": "Sénégal",
+    "capitale": "Dakar",
+    "langue": "Français, wolof",
+    "monnaie": "Franc CFA",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "TJ": {
+    "nom": "Tadjikistan",
+    "capitale": "Douchanbé",
+    "langue": "Tadjik",
+    "monnaie": "Somoni",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "TZ": {
+    "nom": "Tanzanie",
+    "capitale": "Dodoma",
+    "langue": "Swahili, anglais",
+    "monnaie": "Shilling tanzanien",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "TW": {
+    "nom": "Taïwan",
+    "capitale": "Taipei",
+    "langue": "Mandarin",
+    "monnaie": "Nouveau dollar de Taïwan",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "TD": {
+    "nom": "Tchad",
+    "capitale": "N'Djaména",
+    "langue": "Français, arabe",
+    "monnaie": "Franc CFA",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "CZ": {
+    "nom": "Tchéquie",
+    "capitale": "Prague",
+    "langue": "Tchèque",
+    "monnaie": "Couronne tchèque",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "TF": {
+    "nom": "Terres australes françaises",
+    "capitale": "Port-aux-Français",
+    "langue": "Français",
+    "monnaie": "Euro",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "TH": {
+    "nom": "Thaïlande",
+    "capitale": "Bangkok",
+    "langue": "Thaï",
+    "monnaie": "Baht",
+    "hotels": [
+      {
+        "nom": "Lub d Bangkok Silom",
+        "ville": "Bangkok",
+        "specialite": "Auberge dans le quartier de Silom",
+        "prix": "$ · petit budget (dortoirs et chambres)"
+      }
+    ],
+    "restos": [
+      {
+        "nom": "Thipsamai",
+        "ville": "Bangkok",
+        "specialite": "Pad thaï",
+        "prix": "$ · pas cher"
+      }
+    ],
+    "avis": []
+  },
+  "TL": {
+    "nom": "Timor oriental",
+    "capitale": "Dili",
+    "langue": "Tétoum, portugais",
+    "monnaie": "Dollar américain",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "TG": {
+    "nom": "Togo",
+    "capitale": "Lomé",
+    "langue": "Français",
+    "monnaie": "Franc CFA",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "TT": {
+    "nom": "Trinité-et-Tobago",
+    "capitale": "Port-d'Espagne",
+    "langue": "Anglais",
+    "monnaie": "Dollar de Trinité-et-Tobago",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "TN": {
+    "nom": "Tunisie",
+    "capitale": "Tunis",
+    "langue": "Arabe",
+    "monnaie": "Dinar tunisien",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "TM": {
+    "nom": "Turkménistan",
+    "capitale": "Achgabat",
+    "langue": "Turkmène",
+    "monnaie": "Manat turkmène",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "TR": {
+    "nom": "Turquie",
+    "capitale": "Ankara",
+    "langue": "Turc",
+    "monnaie": "Livre turque",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "UA": {
+    "nom": "Ukraine",
+    "capitale": "Kyiv",
+    "langue": "Ukrainien",
+    "monnaie": "Hryvnia",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "UY": {
+    "nom": "Uruguay",
+    "capitale": "Montevideo",
+    "langue": "Espagnol",
+    "monnaie": "Peso uruguayen",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "VU": {
+    "nom": "Vanuatu",
+    "capitale": "Port-Vila",
+    "langue": "Bichelamar, anglais, français",
+    "monnaie": "Vatu",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "VE": {
+    "nom": "Venezuela",
+    "capitale": "Caracas",
+    "langue": "Espagnol",
+    "monnaie": "Bolivar",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "VN": {
+    "nom": "Viêt Nam",
+    "capitale": "Hanoï",
+    "langue": "Vietnamien",
+    "monnaie": "Dong",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "YE": {
+    "nom": "Yémen",
+    "capitale": "Sanaa",
+    "langue": "Arabe",
+    "monnaie": "Rial yéménite",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "ZM": {
+    "nom": "Zambie",
+    "capitale": "Lusaka",
+    "langue": "Anglais",
+    "monnaie": "Kwacha zambien",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "ZW": {
+    "nom": "Zimbabwe",
+    "capitale": "Harare",
+    "langue": "Anglais, shona, ndébélé (et autres)",
+    "monnaie": "Dollar zimbabwéen (ZiG)",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "EG": {
+    "nom": "Égypte",
+    "capitale": "Le Caire",
+    "langue": "Arabe",
+    "monnaie": "Livre égyptienne",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "AE": {
+    "nom": "Émirats arabes unis",
+    "capitale": "Abou Dabi",
+    "langue": "Arabe",
+    "monnaie": "Dirham des Émirats",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "EC": {
+    "nom": "Équateur",
+    "capitale": "Quito",
+    "langue": "Espagnol",
+    "monnaie": "Dollar américain",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "ER": {
+    "nom": "Érythrée",
+    "capitale": "Asmara",
+    "langue": "Tigrinya, arabe, anglais",
+    "monnaie": "Nakfa",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "US": {
+    "nom": "États-Unis",
+    "capitale": "Washington",
+    "langue": "Anglais",
+    "monnaie": "Dollar américain",
+    "hotels": [
+      {
+        "nom": "HI New York City Hostel",
+        "ville": "New York",
+        "specialite": "Grande auberge près de Central Park",
+        "prix": "$ · petit budget (dortoirs et chambres)"
+      }
+    ],
+    "restos": [
+      {
+        "nom": "Joe's Pizza",
+        "ville": "New York",
+        "specialite": "Pointes de pizza new-yorkaise",
+        "prix": "$ · pas cher"
+      },
+      {
+        "nom": "Los Tacos No. 1",
+        "ville": "New York",
+        "specialite": "Tacos (Chelsea Market)",
+        "prix": "$ · pas cher"
+      }
+    ],
+    "avis": []
+  },
+  "ET": {
+    "nom": "Éthiopie",
+    "capitale": "Addis-Abeba",
+    "langue": "Amharique",
+    "monnaie": "Birr",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "FK": {
+    "nom": "Îles Malouines",
+    "capitale": "Stanley",
+    "langue": "Anglais",
+    "monnaie": "Livre des Malouines",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  },
+  "SB": {
+    "nom": "Îles Salomon",
+    "capitale": "Honiara",
+    "langue": "Anglais",
+    "monnaie": "Dollar des Salomon",
+    "hotels": [],
+    "restos": [],
+    "avis": []
+  }
+}

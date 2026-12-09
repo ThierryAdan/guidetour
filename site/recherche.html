@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Guidetour</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <h1>Guidetour</h1>
+    <p class="slogan">Tourne le globe, clique sur un pays et prépare ton voyage.</p>
+
+    <div class="barre">
+      <input type="search" id="recherche" list="liste-pays" placeholder="Rechercher un pays..." aria-label="Rechercher un pays">
+      <datalist id="liste-pays"></datalist>
+      <button type="button" id="hasard">🎲 Surprends-moi</button>
+    </div>
+
+    <div id="favoris"></div>
+  </header>
+
+  <!-- Mise en page : menu à gauche, globe à droite -->
+  <div class="mise-en-page">
+
+    <!-- ===== MENU LATÉRAL (adapté de la maquette Figma de Zak) ===== -->
+    <aside id="menu-lateral">
+
+      <!-- Texte + flèche au-dessus du logo -->
+      <div class="hint" id="hint">
+        <span>Cliquez sur le logo</span>
+        <svg viewBox="0 0 24 40" aria-hidden="true">
+          <path d="M12 2 V32 M3 23 L12 34 L21 23" />
+        </svg>
+      </div>
+
+      <!-- Zone carrée qui contient l'anneau et le logo -->
+      <div class="zone-anneau">
+
+        <!-- Anneau (caché au départ, apparaît après le clic sur le logo).
+             Chaque partie ouvre l'onglet correspondant de la fiche pays (voir menu.js). -->
+        <div class="ring-wrap" id="ringWrap">
+          <svg class="ring" id="ring" viewBox="0 0 600 600" role="navigation" aria-label="Menu Guidetour">
+            <a class="seg" href="#recherche" data-cible="recherche" aria-label="recherche">
+              <path class="seg-shape" d="M116.0 95.6 A275 275 0 0 1 484.0 95.6 L410.4 177.4 A165 165 0 0 0 189.6 177.4 Z"/>
+              <text class="label" x="300.0" y="80.0">recherche</text>
+            </a>
+            <a class="seg" href="#fiche" data-cible="avis" aria-label="avis">
+              <path class="seg-shape" d="M504.4 116.0 A275 275 0 0 1 504.4 484.0 L422.6 410.4 A165 165 0 0 0 422.6 189.6 Z"/>
+              <text class="label" x="520.0" y="300.0">avis</text>
+            </a>
+            <a class="seg" href="#fiche" data-cible="vols" aria-label="billets">
+              <path class="seg-shape" d="M484.0 504.4 A275 275 0 0 1 116.0 504.4 L189.6 422.6 A165 165 0 0 0 410.4 422.6 Z"/>
+              <text class="label" x="300.0" y="520.0">billets</text>
+            </a>
+            <a class="seg" href="#fiche" data-cible="hotels" aria-label="hotels">
+              <path class="seg-shape" d="M95.6 484.0 A275 275 0 0 1 95.6 116.0 L177.4 189.6 A165 165 0 0 0 177.4 410.4 Z"/>
+              <text class="label" x="80.0" y="300.0">hotels</text>
+            </a>
+          </svg>
+        </div>
+
+        <!-- Logo au centre -->
+        <button class="logo-btn" id="logoBtn" aria-label="Ouvrir le menu">
+          <img src="images/logo.png" alt="Guidetour - we make it easier">
+        </button>
+
+      </div>
+
+      <p class="slogan-menu">we make it easier</p>
+    </aside>
+
+    <!-- ===== GLOBE ===== -->
+    <main>
+      <div id="globe"></div>
+      <p class="legende">
+        <span class="pastille pastille-info"></span> Fiche complète
+        <span class="pastille pastille-choisi"></span> Pays choisi
+      </p>
+    </main>
+
+  </div>
+
+  <div id="fiche"></div>
+
+  <script src="https://unpkg.com/globe.gl@2.46.2"></script>
+  <script src="js/globe.js"></script>
+  <script src="js/menu.js"></script>
+</body>
+</html>
